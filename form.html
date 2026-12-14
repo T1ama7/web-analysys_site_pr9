@@ -4,33 +4,35 @@
 <style>body{font-family:Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#222}
 nav a{margin-right:16px}a.btn{display:inline-block;background:#2b6cb0;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none}
 table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px 10px}</style>
-<!-- ===== Яндекс Метрика: замените 00000000 на номер своего счётчика ===== -->
+<!-- ===== Яндекс Метрика, счётчик 115067701 ===== -->
 <script type="text/javascript">
   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-  ym(00000000, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+  ym(115067701, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true, trackHash:true });
 </script>
-<!-- ===== Matomo: замените адрес и idSite на свои из Matomo Cloud ===== -->
+<!-- ===== Matomo Cloud, svobodnaya-auditoria, idSite 1 ===== -->
 <script>
   var _paq = window._paq = window._paq || [];
   _paq.push(['setDocumentTitle', document.title]);
   _paq.push(['trackPageView']);
   _paq.push(['enableLinkTracking']);
   (function() {
-    var u="https://ВАШ-АККАУНТ.matomo.cloud/";
+    var u="https://svobodnaya-auditoria.matomo.cloud/";
     _paq.push(['setTrackerUrl', u+'matomo.php']);
     _paq.push(['setSiteId', '1']);
     var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-    g.async=true; g.src='https://cdn.matomo.cloud/ВАШ-АККАУНТ.matomo.cloud/matomo.js'; s.parentNode.insertBefore(g,s);
+    g.async=true; g.src='https://cdn.matomo.cloud/svobodnaya-auditoria.matomo.cloud/matomo.js'; s.parentNode.insertBefore(g,s);
   })();
   // Цель 2 «Клик по кнопке "Записаться"» отправляется в обе системы одной функцией
   function goalSignup(){
-    if (window.ym) ym(00000000, 'reachGoal', 'signup_click');
+    if (window.ym) ym(115067701, 'reachGoal', 'signup_click');
     _paq.push(['trackEvent', 'cta', 'click', 'signup']);
   }
 </script>
 
+<!-- ===== WebMetrics ===== -->
+<script defer src="https://app.web-metrics.ru/em.js" data-website-id="b8bbb9a2-6e31-487e-bfa1-afb06a458635"></script>
 </head><body>
 <nav><a href="index.html">Главная</a><a href="schedule.html">Расписание</a><a href="form.html">Заявка</a></nav>
 <h1>Забронировать аудиторию</h1><form action="thanks.html" method="get"><p><label>Корпус и аудитория<br><input name="room" required></label></p><p><label>Время<br><input name="time" required></label></p><p><label><input type="checkbox" required> Даю согласие на обработку данных</label></p><button type="submit">Отправить</button></form>
